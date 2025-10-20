@@ -1,0 +1,26 @@
+.library{
+
+    .sobre{
+        margin-top: 20px;
+        background-color: #f6f6f6;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1); 
+
+        h1{
+            color: #007BFF;
+        }
+
+        h2{
+            margin-top: 20px;
+            color: #007BFF;
+        }
+
+        p{
+            margin-top: 10px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+    }
+}
